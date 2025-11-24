@@ -1,0 +1,5 @@
+{
+  "name": "LoveLens AI",
+  "description": "A romantic AI studio to generate, edit, and animate couple photos using Gemini Flash and Veo.",
+  "requestFramePermissions": []
+}
